@@ -104,7 +104,7 @@
 
 ## 许可
 
-- 本仓库的 Lua 脚本与 PowerShell 脚本：[MIT](LICENSE)。
+- han088693-debug 原创的 Lua、PowerShell 脚本及 Markdown 文档采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。此前按 MIT 发布的版本保留原有授权。
 - UE4SS 加载器：[MIT](https://github.com/UE4SS-RE/RE-UE4SS)，完整包内保留其原始 `LICENSE` 与版权声明。
 - 《影之刃零》及游戏内名称、数据归 S-GAME / 灵游坊所有。本仓库不含游戏程序或存档资源。
 
